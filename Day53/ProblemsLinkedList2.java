@@ -36,10 +36,10 @@ public class ProblemsLinkedList2 {
         b.next = c;
         c.next = d;
         d.next = e;
-        display(a);
-         a = reverse(a);
-        System.out.println();
-        display(a);
+//        display(a);
+//         a = reverse(a);
+//        System.out.println();
+//        display(a);
 //        displayRev(a);
     }
 }
